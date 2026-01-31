@@ -29,6 +29,13 @@
         {"key":"柚子","name":"🍐柚子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942553393i9g44g8j82k2g9jg54ih863325555955g5g1595i1741i70lk1i00hji87320gh6j1gkkg0jh4g8697h06ghh3jhl5339731hj7hh5595ilkkkjhh8k261236896432i458hkk4i756kh5k3773jl2j8gj958228h178060g6h72j974g8k1"}, 
          {"key":"文才","name":"🌺文才秒播","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1, "ext": {"sp": "Jpys"}, "timeout": 10},
     {"key":"糯米","name":"🍓糯米秒播","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Nmys"}, "timeout": 10},  
+     {"key":"小猪视频","name":"🐖小猪App","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "XiaoZhu"}, "timeout": 10},
+    {"key":"一起看看","name":"📺一起秒播","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Yqs"}, "timeout": 10},
+    {"key":"仓鼠影视","name":"🐹仓鼠App","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "CangShu"}, "timeout": 10},
+    {"key":"奇奇影视","name":"🐵奇奇App","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "QiQi"}, "timeout": 10},
+
+    {"key":"木瓜影视","name":"🥑木瓜App","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "AppFox", "siteUrl": "http://www.yezitv.top"}, "timeout": 10},
+
         {
             "key": "原创",
             "name": "☀原创影视",
@@ -130,6 +137,251 @@
 {"key":"樱花动漫","name":"💮樱花动漫","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/樱花动漫.json"},
 
 {"key":"聚合短剧","name":"🈴聚合短剧","type":3,"api":"csp_JuheShortDrama","searchable":1,"filterable":0,"switchable":0,"ext":{"host":{"甜圈":"https://mov.cenguigui.cn","锦鲤":"https://api.jinlidj.com","番茄":"https://reading.snssdk.com","番茄2":"https://fqgo.52dns.cc","星芽":"https://app.whjzjx.cn","星芽登录":"https://u.shytkjgs.com","西饭":"https://xifan-api-cn.youlishipin.com"},"commonConfig":"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"}},
+{
+            "key": "cctv",
+            "name": "🇨🇳央视大全",
+            "type": 3,
+            "api": "csp_CCTV",
+            "jar": "./lib/HeChengChaXiu7.jar",
+            "searchable": 0,
+            "filterable": 0,
+            "ext": "./lib/央视大全.json"
+        },
+        {
+            "api": "./甜圈短剧.py",
+            "filterable": 1,
+            "key": "py_甜圈短剧",
+            "name": "🔰集多短剧",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        },
+        {
+            "key": "邵氏短剧",
+            "name": "🌽邵氏短剧",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "分类": "电影$1#电视剧$2#综艺$3#动漫$4#短剧$40#🧕女频$41#🐸反转$42#🐧脑洞$43#🐒穿越$44#🦊仙侠$45#🦉都市$46#123$31",
+                "分类url": "http://www.deyangs.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html;;mrc"
+            }
+        },   
+
+        {
+            "key": "抖音短剧",
+            "name": "🥥抖快短剧",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+    "作者": "年少轻狂",
+    "站名": "",
+    "请求头": "User-Agent$MOBILE_UA",
+    "编码": "UTF-8",
+    "图片代理": "0",
+    "主页url": "https://www.szadf.com/search.php?page=1&searchtype=5&order=hit&tid=30",
+    "首页": "120",
+    "起始页": "1",
+    "分类url": "https://szadf.com/search.php?page={catePg}&searchtype=5&tid={cateId}&jq={class}&area={area}&year={year};;mrc",
+    "分类": "🍑抖音短剧$43#🍓快手短剧$44",
+    "二次截取": "",
+    "数组": "tu\"&&</li>",
+    "标题": "alt=\"&&\"",
+    "图片": "src=\"&&\"",
+    "副标题": "bteas1213 tip\">&&<",
+    "链接": "href=\"&&\"",
+    "影片年代": "上映：&&</dd>",
+    "影片地区": "地区：&&</li>",
+    "影片类型": "分类&&</dd>",
+    "状态": "更新：&&</dd>",
+    "导演": "导演：&&</dd>",
+    "主演": "主演：&&</dd>",
+    "简介": "👶+<p>&&</p>",
+    "线路二次截取": "top-info-right-main\">&&class=\"gtrf1213 juqing",
+    "线路数组": "hrns1213 name\">&&</div>",
+    "线路标题": "👶+<dd>&&</dd>",
+    "播放二次截取": "top-info-right-main\">&&class=\"gtrf1213 juqing",
+    "播放数组": "bgrw1213 play\">&&</div>",
+    "播放列表": "<a&&/a>",
+    "播放标题": ">&&<[不包含:дрр滈凊]",
+    "播放链接": "href=\"&&\"",
+    "解析": "",
+    "直接播放": "0",
+    "播放请求头": "",
+    "嗅探词": ".mp4#.m3u8",
+    "过滤词": "",
+    "跳转播放链接": "var *=\"&&\"",
+    "跳转解析": "",
+    "搜索请求头": "User-Agent$MOBILE_UA",
+    "搜索url": "",
+    "搜索模式": "1",
+    "搜索后缀": "",
+    "搜索二次截取": "",
+    "筛选": "1",
+    "类型": "",
+    "剧情": "",
+    "剧情值": "*",
+    "地区": "",
+    "地区值": "*",
+    "年份": "",
+    "年份值": "*",
+    "语言": "",
+    "语言值": "*",
+    "字母": "A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9",
+    "字母值": "*",
+    "排序": "时间&人气&评分",
+    "排序值": "time&hits&score"
+}
+                
+        },  
+ {
+            "key": "旺旺短剧",
+            "name": "😛旺旺短剧",
+            "type": 1,
+            "api": "https://wwzy.tv/api.php/provide/vod/",
+            "quickSearch": 1,
+            "searchable": 1,
+            "filterable": 0
+        },
+{
+            "key": "cjzy_360资源",
+            "name": "3⃣360短剧",
+            "type": 1,
+            "searchable": 0,
+            "quickSearch": 1,
+            "filterable": 1,
+            "api": "https://360zy.com/api.php/provide/vod",
+            "categories": [
+                "爽文短剧",
+                "现代都市",
+                "脑洞悬疑",
+                "年代穿越",
+                "古装仙侠",
+                "反转爽剧",
+                "女频恋爱",
+                "成长逆袭"
+            ]
+        },        
+ {
+            "key": "河马短剧",
+            "name": "🐎小马短剧",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "./lib/河马短剧.json"
+        },
+
+
+        {
+            "api": "./apiv387软鸭短剧.py",
+            "filterable": 1,
+            "key": "py_好好短剧",
+            "name": "🐤周黑鸭短剧",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 3
+        },
+ {
+            "key": "喵短剧",
+            "name": "🐤精武鸭短剧",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "发布页": "https://miaotv.net/",
+                "主页url": "https://miaotv.net/api/app.json;post;tag=短剧",
+                "分类url": "https://miaotv.net/api/recent.json;post;tag={cateId}&page={catePg};;d1",
+                "分类": "现代都市&女频恋爱&古装仙侠&反转爽剧&年代穿越&脑洞悬疑&重生民国&穿越现代&擦边短剧&言情总裁&悬疑烧脑&短剧大全",
+                "分类值": "*",
+                "数组": "recent",
+                "图片": "Cover",
+                "标题": "Title",
+                "副标题": "",
+                "链接": "ID",
+                "链接前缀": "https://miaotv.net/api/video.json;post;id=",
+                "影片年代": "年代：&&\"",
+                "影片地区": "地区：&&\"",
+                "影片类型": "Tag\":\"&&\"",
+                "导演": "导演：&&\"",
+                "主演": "演员：&&\"",
+                "简介": "【乐哥提醒您：请不要相信视频中的广告，以免上当受骗！】👉+Blurb\":\"&&\"",
+                "线路数组": "ID&&List[替换:Name\":\">>Name\":\"%E2%9C%A8%E4%B9%90%E5%93%A5%E6%8E%A8%E8%8D%90%E2%9C%A8%E3%80%90]",
+    "线路标题": "urlDecode(Name\":\"&&\")+】",
+                "播放数组": "List\":\\[&&\\]",
+                "播放列表": "{&&}",
+                "播放标题": "Name\":\"&&\"",
+                "播放链接": "URL\":\"&&\"",
+                "搜索url": "https://miaotv.net/api/search.json;post;keyword={wd}&page={pg}"
+            }
+        },        
+       
+ {
+            "key": "短剧AI",
+            "name": "🆔你的短剧",
+            "type": 3,
+            "api": "csp_DuanJuCen",
+            "jar": "./voxa.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": {
+                "classes": "./duanjucen.json"
+            }
+        },       
+             {
+            "key": "全能短剧",
+            "name": "👌🏻一番短剧",
+            "type": 3,
+            "api": "csp_DuanJuCen",
+            "jar": "./vox.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": {
+                "classes": "./duanjucen.json"
+            }
+        },
+        
+        {
+            "key": "新河马短剧",
+            "name": "🦛河马短剧",
+            "type": 3,
+            "api": "csp_DuanJuHm",
+            "jar": "./jd.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "timeout": 60,
+            "style": {
+                "type": "rect",
+                "ratio": 1.309
+            },
+            "ext": {
+                "siteUrl": "https://freevideo.zqqds.cn",
+                "msg": "124421jh8lk39646pgruC6dATnyTtf6ewyst71opcsJfticyXxWGbU5x4zxzEQ5LWhshM7QSmwiAgf0H4RN8rjjuUPQPPsiTj8Yz48I27L5SoL/Lbg70J558Qnv6Dtdt9BeeyWciQnnqApDLzxuKF+nEHryocRY26k1efEO43zCfP69tVyTyWvQ/MT7q/J7KDiOdwg0CGUc0cPhVc3AiwU6ZXIapEVCaeJ1OkLO2LzfrGsCulTGV9LrN4N8omBYpohl4BgdDhg8SQwEh9MoFXC1M2AqzePjz+itosXK3VQ3Ch4ba88bCsZSAs56JWl570OQ5t3yuPDslC75Y1p4Y9x9OOnztqiDqRbgpaXR5KWKYWfjU9T1H2SXW3uAmq9Z2GQKDrAQT7gB35NJeagOshSRZScjiS3Ss7lf/6iMfs9NInk9DfLj/H/9HCcIDRr1AG/ZGgLLtB/doGr0l/oENwrHwu+kLjzqWcmiAPcaLdbeeK18hxlYJBvXIlfjoWgopvFnm7338rR8k7EwtnU39fRJph5WcuPdvL5ZivGdWO+EYQ47zLhX038Vcju8iF3omFTj5W6D9FEOXryKIMCBgi8G5t+I73iaFCGGzTA=="
+            }
+        },
+   {
+            "key": "好看短剧",
+            "name": "👌🏻好看短剧",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "ext": {
+                "简介": "刘公子为您剧情介绍:+简介：&&",
+                "副标题": "公子专属",
+                "线路标题": "iconfont hl-icon-shipin\">&&",
+                "分类url": "https://duanjuhk.com/vodshow/id/{cateId}/page/{catePg}/year/{year}.html",
+                "分类": "精选$jingxuanduanju#都市$dushi#穿越$chuanyue#古装$gudai"
+            }
+        },
+
 {"name":"🍉找短剧","key":"找短剧","type":3,"api":"csp_HgggAmns","indexs":1,"searchable":0,"filterable":0,"quickSearch":0,"changeable":0,"jar":"./lib/custom_spider.jar"},
 {"name":"🍩甜圈短剧","key":"甜圈短剧","type":3,"api":"csp_TQdjAmns","searchable":1,"filterable":1,"quickSearch":1,"changeable":1,"jar":"./lib/custom_spider.jar"},
 {"name":"🎦豪堪短剧","key":"豪堪短剧","type":3,"api":"csp_HHkkAmns","searchable":1,"filterable":1,"quickSearch":1,"changeable":1,"jar":"./lib/custom_spider.jar"},
