@@ -327,34 +327,22 @@
             "name": "🆔你的短剧",
             "type": 3,
             "api": "csp_DuanJuCen",
-            "jar": "./voxa.jar",
+            "jar": "./lib/voxa.jar",
             "searchable": 1,
             "quickSearch": 1,
             "changeable": 1,
             "ext": {
-                "classes": "./duanjucen.json"
+                "classes": "./lib/duanjucen.json"
             }
         },       
-             {
-            "key": "全能短剧",
-            "name": "👌🏻一番短剧",
-            "type": 3,
-            "api": "csp_DuanJuCen",
-            "jar": "./vox.jar",
-            "searchable": 1,
-            "quickSearch": 1,
-            "changeable": 1,
-            "ext": {
-                "classes": "./duanjucen.json"
-            }
-        },
+            
         
         {
             "key": "新河马短剧",
             "name": "🦛河马短剧",
             "type": 3,
             "api": "csp_DuanJuHm",
-            "jar": "./jd.jar",
+            "jar": "./lib/jd.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
