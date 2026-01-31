@@ -711,17 +711,17 @@
    
    
 
-    {"key":"聚合直播","name":"📽️聚合┃直播","type": 3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"filterable":1, "ext": {"sp": "Living"}, "timeout": 10},
-    {"key":"快手直播","name":"😎快手┃直播","type": 3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext": {"sp": "KsLive"}, "timeout":10},
-    {"key":"虎牙直播","name":"🐯虎牙┃直播","type": 3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext": {"sp": "Huya"}, "timeout":10},
+    {"key":"聚合直播","name":"📽️聚合直播","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"filterable":1, "ext": {"sp": "Living"}, "timeout": 10},
+    {"key":"快手直播","name":"😎快手直播","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext": {"sp": "KsLive"}, "timeout":10},
+    {"key":"虎牙直播","name":"🐯虎牙直播","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"filterable":1,"style":{"type":"rect","ratio":1.433},"ext": {"sp": "Huya"}, "timeout":10},
 
-    {"key":"瓜子看球","name":"⚽瓜子┃看球","type":3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"},"ext": {"sp": "GzSport"}, "timeout":10},
-    {"key":"88看球","name":"⚽88┃看球","type":3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"},"ext": {"sp": "Kanqiu"}, "timeout":10},
+    {"key":"瓜子看球","name":"⚽瓜子看球","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"},"ext": {"sp": "GzSport"}, "timeout":10},
+    {"key":"88看球","name":"⚽88看球","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"},"ext": {"sp": "Kanqiu"}, "timeout":10},
 
-    {"key":"爱听音乐","name":"🎧爱听┃音乐","type":3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "AiMusic"}, "timeout":10},
-    {"key":"酷狗音乐","name":"🐕酷狗┃音乐","type":3,"api":"csp_AweSomeGuard","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "KuGou"}, "timeout":10},
-    {"key":"世界听书","name":"🎸世界┃听书","type":3,"api":"csp_AweSomeGuard","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "BookTing"}, "timeout":10},
-    {"key":"六月听书","name":"🎤六月┃听书","type":3,"api":"csp_AweSomeGuard","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "WeiTing"}, "timeout":10},
+    {"key":"爱听音乐","name":"🎧爱听音乐","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "AiMusic"}, "timeout":10},
+    {"key":"酷狗音乐","name":"🐕酷狗音乐","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "KuGou"}, "timeout":10},
+    {"key":"世界听书","name":"🎸世界听书","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "BookTing"}, "timeout":10},
+    {"key":"六月听书","name":"🎤六月听书","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "WeiTing"}, "timeout":10},
 
 {"key":"csp_Kanqiu","name":"⚾看球","type":3,"api":"csp_Kanqiu","searchable":1,"quickSearch":1,"changeable":0,"gridview":3,"style":{"type":"list"}},
 {"key":"csp_Kugou","name":"🐶酷狗","type":3,"api":"csp_Kugou","playerType":2,"ext":{"classes":[{"type_name":"酷狗","type_id":"kugou"}]}},
