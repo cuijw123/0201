@@ -827,6 +827,13 @@
             "ua": "bingcha/1.1 (mianfeifenxiang) "
         },
         {
+            "name": "💖龙潭直播",
+            "type": 0,
+            "url": "https://down.nigx.cn/raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg1.m3u",
+            "playerType": 2,
+            "timeout": 10
+        },
+        {
             "name": "🔯飞扬直播",
             "type": 0,
             "url": "http://hucongrong.tttttttttt.top/fyzb.txt",
