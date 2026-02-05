@@ -25,9 +25,25 @@
             "quickSearch": 1,
             "filterable": 1
         },
+          {
+      "key": "糯米",
+      "name": "☀糯米影视",
+      "type": 3,
+      "api": "csp_AweSomeGuard",
+      "jar": "./tw2893.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "filterable": 1,
+      "ext": {
+        "sp": "Nmys",
+        "danmu": true
+      },
+      "timeout": 10
+    },
            {
       "key": "奇奇弹幕版",
-      "name": "🍋七七影院",
+      "name": "🍑七七影院",
       "type": 3,
       "api": "csp_AweSomeGuard",
       "jar": "./tw2893.jar",
@@ -43,7 +59,61 @@
     },     
   {"key":"荐片","name":"⚔️荐片影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Jianpian"}, "timeout":10},  
       {"key":"csp_Btt","name":"🌞比特影视","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1, "ext": {"sp": "Btt"}, "timeout": 10}, 
-   
+   {
+      "key": "麻雀",
+      "name": "🐦‍⬛麻雀影视",
+      "type": 3,
+      "quickSearch": 1,
+      "searchable": 1,
+      "api": "./apiv451Applzxw.py",
+      "ext": "http://118.89.203.120:8365/"
+    },
+       {
+            "key": "柠檬",
+            "name": "🍋柠檬影视",
+            "type": 3,
+            "api": "csp_Nmvod",
+            "playerType": 2,
+            "jar": "./柠檬.jar",
+            "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
+        },
+  {
+      "key": "1905",
+      "name": "1️⃣1905影视",
+      "type": 3,
+      "jar": "./kjtw.jar",            
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    
+    
+        {
+      "key": "还行",
+      "name": "☀无意影视",
+      "type": 3,
+      "jar": "./kjtw.jar",                                                            
+      "api": "csp_AppYs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "http://m51.gotto.top/api.php/v1.vod"
+    },
+    
+    
+        {
+      "key": "数字",
+      "name": "🈯️数字影视",
+      "type": 3, 
+      "jar": "./kjtw.jar",           
+      "quickSearch": 1,
+      "api": "csp_AppGet",
+      "ext": {
+        "url": "http://app1-0-0.87333.cc",
+        "dataKey": "VwsHxkCViDXEExWa",
+        "dataIv": "VwsHxkCViDXEExWa"
+      }
+    },       
  {"key":"lanyingys","name":"🍊橘子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i794256239kj6h5128l9jllk7jj50i18630285h4j17hikk1k560954845ig0j75l92972l18gliilll11lg8l26h3h07ggg6j3k83gjj65g537l41h16gjl3i1g7g026752gig5k640ji4gl113024k6lk6j22h09llhj7jk35l2384j"},
         {"key":"柚子","name":"🍐柚子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942553393i9g44g8j82k2g9jg54ih863325555955g5g1595i1741i70lk1i00hji87320gh6j1gkkg0jh4g8697h06ghh3jhl5339731hj7hh5595ilkkkjhh8k261236896432i458hkk4i756kh5k3773jl2j8gj958228h178060g6h72j974g8k1"}, 
          {"key":"小白","name":"🍼小白影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "XiaoBai"}, "timeout": 10},
