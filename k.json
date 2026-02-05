@@ -27,7 +27,7 @@
         },
   {"key":"荐片","name":"⚔️荐片影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Jianpian"}, "timeout":10},  
       {"key":"csp_Btt","name":"🌞比特影视","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1, "ext": {"sp": "Btt"}, "timeout": 10}, 
-      
+     {"key":"芬奇","name":"🐹芬奇视频","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "FenQi"}, "timeout": 10},    
  {"key":"lanyingys","name":"🍊橘子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i794256239kj6h5128l9jllk7jj50i18630285h4j17hikk1k560954845ig0j75l92972l18gliilll11lg8l26h3h07ggg6j3k83gjj65g537l41h16gjl3i1g7g026752gig5k640ji4gl113024k6lk6j22h09llhj7jk35l2384j"},
         {"key":"柚子","name":"🍐柚子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942553393i9g44g8j82k2g9jg54ih863325555955g5g1595i1741i70lk1i00hji87320gh6j1gkkg0jh4g8697h06ghh3jhl5339731hj7hh5595ilkkkjhh8k261236896432i458hkk4i756kh5k3773jl2j8gj958228h178060g6h72j974g8k1"}, 
          {"key":"小白","name":"🍼小白影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "XiaoBai"}, "timeout": 10},
