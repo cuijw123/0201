@@ -30,6 +30,7 @@
       "name": "☀七七影院",
       "type": 3,
       "api": "csp_AweSomeGuard",
+      "jar": "./tw2893.jar",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
