@@ -198,7 +198,14 @@
             "changeable": 1,
             "ext": "AO7TcBkd8I/B5wQc4Qma+pU="
         },
-
+ {
+            "key": "金牌影视",
+            "name": "⭐️金牌影视",
+            "type": 3,                        
+            "jar": "./kjtw.jar",
+            "api": "csp_Jpys",
+            "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+        },
         {
             "key": "欢视",
             "name": "👓欢视多线",
@@ -898,8 +905,7 @@
 
     {"key":"爱听音乐","name":"🎧爱听音乐","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "AiMusic"}, "timeout":10},
     {"key":"酷狗音乐","name":"🐕酷狗音乐","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":0,"quickSearch":0,"changeable":0,"ext": {"sp": "KuGou"}, "timeout":10},
-    {"key":"世界听书","name":"🎸世界听书","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "BookTing"}, "timeout":10},
-    {"key":"六月听书","name":"🎤六月听书","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":0,"changeable":0,"ext": {"sp": "WeiTing"}, "timeout":10},
+
 
 
 
@@ -907,20 +913,10 @@
     
                
     
-    {
-      "key": "央库云",
-      "name": "☀央视🔹大全",
-      "type": 3,
-      "api": "./lib/apiv235央库云.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
+   
     {
       "key": "央视影视",
-      "name": "☀央视🔹栏目",
+      "name": "☀央视栏目",
       "type": 3,
       "api": "./lib/apiv259央视影视.py",
       "searchable": 1,
@@ -933,16 +929,7 @@
     
     
     
-            {
-            "key": "金牌影视",
-            "name": "☀金牌",
-            "type": 3,                        
-            "jar": "./kjtw.jar",
-            "api": "csp_Jpys",
-            "ext": "https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
-  
-
+           
      
         
  
@@ -952,7 +939,7 @@
 
         {
       "key": "世界听书",
-      "name": "📚世界🔹听书",
+      "name": "📚世界听书",
       "type": 3,
       "api": "csp_AweSomeGuard",
       "searchable": 1,
@@ -965,7 +952,7 @@
     },
     {
       "key": "六月听书",
-      "name": "📚六月🔹听书",
+      "name": "📚六月听书",
       "type": 3,
       "api": "csp_AweSomeGuard",
       "searchable": 1,
@@ -980,7 +967,7 @@
     
     {
       "key": "DJ呦呦音乐网",
-      "name": "🎤呦呦🔹音乐",
+      "name": "🎤呦呦音乐",
       "type": 3,            
       "jar": "./kjtw.jar",
       "api": "csp_XYQHiker",
@@ -991,7 +978,7 @@
     },
     {
       "key": "bili_演唱会",
-      "name": "🎤看演🔹唱会",
+      "name": "🎤看演唱会",
       "jar": "./kjtw.jar",            
       "type": 3,
       "api": "csp_Bili",
@@ -1012,7 +999,7 @@
     
         {
       "key": "yhdm",
-      "name": "🦸‍♂️樱花🔹动漫",
+      "name": "🦸‍♂️樱花动漫",
       "type": 3,
       "api": "csp_AweSomeGuard",
       "searchable": 1,
@@ -1028,7 +1015,7 @@
     
         {
       "key": "动漫巴士",
-      "name": "🦸‍♂️巴士🔹动漫",
+      "name": "🦸‍♂️巴士动漫",
       "type": 3,
       "api": "csp_AweSomeGuard",
       "searchable": 1,
