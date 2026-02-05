@@ -127,6 +127,47 @@
 
     {"key":"木瓜影视","name":"🥑木瓜App","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "AppFox", "siteUrl": "http://www.yezitv.top"}, "timeout": 10},
 
+
+      {
+            "key": "麒麟影院",
+            "name": "🐲麒麟影院",
+            "type": 3,                                           
+            "jar": "./vo.jar",                                                       
+            "changeable": 0,
+            "api": "csp_Appfox",
+            "ext": {
+                "host": "https://qh.70qh.top",
+                "ver": 2
+            }
+        },     
+  {
+      "key": "py_jieyingshi",
+      "name": "⭐️七星影界",
+      "type": 3,
+      "api": "./apiv501jieyingshi.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    },
+
+            {
+      "key": "云云弹幕版",
+      "name": "☁️云速视频",
+      "type": 3,
+      "api": "csp_AweSomeGuard",
+         "jar": "./tw2893.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "filterable": 1,
+      "ext": {
+        "sp": "YunYun",
+        "danmu": true
+      },
+      "timeout": 10
+    },
+
         {
             "key": "原创",
             "name": "☀原创影视",
