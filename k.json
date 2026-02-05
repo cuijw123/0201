@@ -463,6 +463,21 @@
                 "斯诺克"
             ]
         },
+    {
+            "key": "VIP电影",
+            "name": "🇻VIP┃影视",
+            "type": 3,
+            "api": "csp_XBPQ",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "请求头": "User-Agent$MOBILE_UA",
+                "编码": "UTF-8",
+                "分类url": "https://vip1280.net/frim/{cateId}/area/{area}/by/{by}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html;;x",
+                "分类": "电影$index1#电视剧$index2#港台$index3#欧美$index4#日韩$index5#泰剧$index22"
+            }
+        },     
         {
             "key": "暴风资源",
             "name": "💎暴风资源",
