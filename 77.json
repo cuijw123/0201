@@ -102,8 +102,8 @@
         "dataIv": "VwsHxkCViDXEExWa"
       }
     },       
- {"key":"lanyingys","name":"🍊橘子影视","type":3,"api":"csp_Xdai",  "jar": "./lib/Yoursmile.jar","playerType":2,"ext":"7lj763gg402i794256239kj6h5128l9jllk7jj50i18630285h4j17hikk1k560954845ig0j75l92972l18gliilll11lg8l26h3h07ggg6j3k83gjj65g537l41h16gjl3i1g7g026752gig5k640ji4gl113024k6lk6j22h09llhj7jk35l2384j"},
-        {"key":"柚子","name":"🍐柚子影视","type":3,"api":"csp_Xdai","playerType":2,"ext":"7lj763gg402i7942553393i9g44g8j82k2g9jg54ih863325555955g5g1595i1741i70lk1i00hji87320gh6j1gkkg0jh4g8697h06ghh3jhl5339731hj7hh5595ilkkkjhh8k261236896432i458hkk4i756kh5k3773jl2j8gj958228h178060g6h72j974g8k1"}, 
+ {"key":"lanyingys","name":"🍊橘子影视","type":3,"api":"csp_Xdai",  "jar": "./smile.jar","playerType":2,"ext":"7lj763gg402i794256239kj6h5128l9jllk7jj50i18630285h4j17hikk1k560954845ig0j75l92972l18gliilll11lg8l26h3h07ggg6j3k83gjj65g537l41h16gjl3i1g7g026752gig5k640ji4gl113024k6lk6j22h09llhj7jk35l2384j"},
+        {"key":"柚子","name":"🍐柚子影视","type":3,"api":"csp_Xdai","jar": "./smile.jar","playerType":2,"ext":"7lj763gg402i7942553393i9g44g8j82k2g9jg54ih863325555955g5g1595i1741i70lk1i00hji87320gh6j1gkkg0jh4g8697h06ghh3jhl5339731hj7hh5595ilkkkjhh8k261236896432i458hkk4i756kh5k3773jl2j8gj958228h178060g6h72j974g8k1"}, 
          {"key":"小白","name":"🍼小白影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "XiaoBai"}, "timeout": 10},
          {"key":"鬼片","name":"🥇鬼片影视","type":3,"api":"./apiv879鬼片之家.js"},
          {"key":"文才","name":"🌺文才秒播","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1, "ext": {"sp": "Jpys"}, "timeout": 10},
@@ -291,7 +291,7 @@
             "name": "🌽邵氏短剧",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "./smile.jar",
+            "jar": "./xyqxbpq.jar",
             "ext": {
                 "请求头": "User-Agent$MOBILE_UA",
                 "编码": "UTF-8",
@@ -305,7 +305,7 @@
             "name": "🥥抖快短剧",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "./smile.jar",
+            "jar": "./xyqxbpq.jar",
             "ext": {
     "作者": "年少轻狂",
     "站名": "",
@@ -400,6 +400,7 @@
             "name": "🐎小马短剧",
             "type": 3,
             "api": "csp_XBPQ",
+            "jar": "./xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -438,7 +439,7 @@
             "name": "🐤精武鸭短剧",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "./smile.jar",
+        "jar": "./xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
@@ -511,7 +512,7 @@
             "name": "👌🏻好看短剧",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "./smile.jar",
+     "jar": "./xyqxbpq.jar",
             "ext": {
                 "简介": "刘公子为您剧情介绍:+简介：&&",
                 "副标题": "公子专属",
@@ -688,7 +689,7 @@
             "name": "🇻VS影院",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "./smile.jar",
+         "jar": "./xyqxbpq.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
