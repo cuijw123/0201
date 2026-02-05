@@ -25,6 +25,21 @@
             "quickSearch": 1,
             "filterable": 1
         },
+           {
+      "key": "奇奇弹幕版",
+      "name": "☀七七影院",
+      "type": 3,
+      "api": "csp_AweSomeGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "filterable": 1,
+      "ext": {
+        "sp": "QiQi",
+        "danmu": true
+      },
+      "timeout": 10
+    },     
   {"key":"荐片","name":"⚔️荐片影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Jianpian"}, "timeout":10},  
       {"key":"csp_Btt","name":"🌞比特影视","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1, "ext": {"sp": "Btt"}, "timeout": 10}, 
    
