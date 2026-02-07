@@ -1115,15 +1115,9 @@
             "timeout": 10
         },  
 
-  {
-            "name": "👓谢谢直播",
-            "type": 0,
-            "url": "http://hucongrong.tttttttttt.top/xxzb.txt",
-            "playerType": 2,
-            "timeout": 10
-        },            
+  
     {
-      "name": "线路①如失效切换其他线路",
+      "name": "💖线路①如失效切换其他线路",
       "type": 0,
       "url": "http://rihou.cc:555/gggg.nzk",
       "playerType": 2,
@@ -1134,7 +1128,7 @@
     
     
      {
-      "name": "冰茶②",
+      "name": "💖冰茶②",
       "type": 0,
       "url": "https://bc.188766.xyz/?ip=&mima=bingcha1130",
       "playerType": 2,
@@ -1145,7 +1139,7 @@
    
    
        {
-      "name": "天微③",
+      "name": "💖天微③",
       "type": 0,
       "url": "./lib/kjtwzb.txt",
       "playerType": 2,
@@ -1154,7 +1148,7 @@
       "logo": "https://epg.112114.eu.org/logo/{name}.png"
     },
     {
-      "name": "AI线④",
+      "name": "💖AI线④",
       "type": 0,
       "url": "./lib/result.m3u",
       "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
@@ -1162,7 +1156,7 @@
       "timeout": 10
     },
     {
-      "name": "线路⑤",
+      "name": "💖线路⑤",
       "type": 0,
       "url": "./lib/interface.txt",
       "playerType": 2,
@@ -1171,7 +1165,7 @@
       "logo": "https://epg.112114.eu.org/logo/{name}.png"
     },
     {
-      "name": "ipv6⑥",
+      "name": "💖ipv6⑥",
       "type": 0,
       "url": "./lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
       "playerType": 2
