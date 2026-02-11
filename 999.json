@@ -49,6 +49,9 @@
     },     
   {"key":"荐片","name":"⚔️荐片影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1,"ext": {"sp": "Jianpian"}, "timeout":10},  
       {"key":"csp_Btt","name":"🌞比特影视","type":3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1, "ext": {"sp": "Btt"}, "timeout": 10}, 
+
+      {"key":"小猫","name":"👑小猫影视","type":3,"searchable":1,"changeable":1,"api":"csp_AppGet","jar": "./1.jar","ext":{"site":"./1.txt","dataKey":"xmyxmyxywlkjxywl","dataIv":"xmyxmyxywlkjxywl"}},
+
    {
       "key": "麻雀",
       "name": "🐦‍麻雀影视",
