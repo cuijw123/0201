@@ -14,6 +14,7 @@
         },
        {"key":"瓜子","name":"🍉瓜子影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1, "ext": {"sp": "Guazi"}, "timeout": 10}, 
         {"key":"独播弹幕版","name":"👠独播影视","type": 3,"api":"csp_AweSomeGuard","jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":0,"filterable":1,"ext": {"sp": "Duboku", "danmu": true}, "timeout": 10},
+        {"key":"农民影视","name":"💡农民｜影视","type":3,"api":"csp_Wwys","jar": "./RinpMUTd.png","ext":"https://vip.wwgz.cn:5200"},
           {
       "key": "糯米",
       "name": "🍚糯米影视",
