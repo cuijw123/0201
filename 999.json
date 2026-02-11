@@ -12,7 +12,7 @@
             "quickSearch": 0,
             "filterable": 0
         },
-        
+       {"key":"瓜子","name":"🍉瓜子影视","type": 3,"api":"csp_AweSomeGuard", "jar": "./RinpMUTd.png","searchable":1,"quickSearch":1,"changeable":1,"filterable":1, "ext": {"sp": "Guazi"}, "timeout": 10}, 
           {
       "key": "糯米",
       "name": "🍚糯米影视",
